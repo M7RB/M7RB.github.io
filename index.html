@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>حسينية الإمام الحسين (ع)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>حسينية الإمام الحسين عليه السلام</h1>
+    <nav>
+      <a href="#live">البث المباشر</a>
+      <a href="#gallery">الصور</a>
+      <a href="#ads">إعلانات</a>
+    </nav>
+  </header>
+
+  <!-- البث المباشر -->
+  <section id="live" class="live-section">
+    <div class="live-container">
+      <div id="live-player"></div>
+      <div id="live-text" class="live-text"></div>
+    </div>
+  </section>
+
+  <!-- الصور -->
+  <section id="gallery" class="gallery">
+    <h2>ألبومات الصور</h2>
+    <div id="photos-container" class="grid"></div>
+  </section>
+
+  <!-- الإعلانات -->
+  <section id="ads" class="ads-section">
+    <h2>إعلانات أهل البلد</h2>
+    <div id="ads-container"></div>
+  </section>
+
+  <!-- نافذة منبثقة -->
+  <div id="modal" class="modal hidden">
+    <span class="close">&times;</span>
+    <img class="modal-img" id="modal-img" src="" alt="">
+  </div>
+
+  <footer>
+    <p>جميع الحقوق محفوظة &copy; <span id="year"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

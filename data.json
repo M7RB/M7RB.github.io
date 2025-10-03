@@ -1,0 +1,12 @@
+{
+  "live": "",
+  "photos": [
+    "https://i.imgur.com/8t8h5gP.jpg"
+  ],
+  "ads": [
+    {
+      "img": "https://i.imgur.com/ad1.jpg",
+      "url": "https://example.com"
+    }
+  ]
+}
